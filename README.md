@@ -1,6 +1,5 @@
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
+git clone https://github.com/JoaopedroQR/Portifolio_JoaoPedro.git
 npm i
 npm run dev
 ```
